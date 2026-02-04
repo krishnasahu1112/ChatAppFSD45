@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Ensure this path is correct based on where your index.css is located */
+@source "../node_modules/flyonui/dist/js/*.js"; 
+
+@plugin "flyonui" {
+   themes: all;
+}
+
+/* Base styles to ensure Tailwind resets work */
+@layer base {
+  :root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--fallback-bc,oklch(var(--bc)/0.2));
+  border-radius: 10px;
+}
